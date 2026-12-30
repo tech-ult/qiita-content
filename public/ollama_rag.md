@@ -194,6 +194,7 @@ LlamaやDeepSeekなどのモデルをローカル環境にダウンロードし�
 
 - ①②をEmbeddingでベクトルデータベースに登録
 - WebUIで日本語で問い合わせた内容をEmbeddingして、ベクトルデータベースを検索
+  - AIチャット・エージェントの画面を素早く作れるOSSのフレームワーク「Streamlit」を利用してWebUIを作成
 - 検索結果をローカルLLMに渡し、回答を作成させる
 
 | 役割	| モデル例	| 仕事 |
@@ -218,6 +219,17 @@ Ollama LLM（qwen3:4b など）
 ```
 
 
+#### CSVファイルの登録画面
+
+![image.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4072121/95fc3757-8a94-49ab-8c2c-0f26e2a1837a.png)
+
+#### ユーザーが検索クエリを入力するプロンプト画面
+
+![image.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4072121/22460784-8158-4ccc-afc3-264d7e1fee2f.png)
+
+#### ネットワーク通信要件のExcelファイルの登録画面
+
+![image.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4072121/912014f7-162a-4c48-a525-94d0e62a3aa0.png)
 
 # まとめ
 今回紹介したOllamaとRAGを組み合わせることで、外部のクラウドサービスに機密情報を送信することなく、社内文書を活用したAI検索・回答生成の仕組みを構築できます。
